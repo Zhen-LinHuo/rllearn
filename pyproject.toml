@@ -1,7 +1,7 @@
 [project]
 name = "rllearn"
 version = "0.1.0"
-description = "Add your description here"
+description = "venv for rllearn repository"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = []
